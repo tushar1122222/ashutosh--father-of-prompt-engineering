@@ -1,0 +1,5 @@
+{
+  "name": "Ashutosh, father of Prompt Engineering",
+  "description": "Upload an image and this application will act as a prompt engineer, generating multiple detailed, descriptive text-to-image prompts based on the image's content.",
+  "requestFramePermissions": []
+}

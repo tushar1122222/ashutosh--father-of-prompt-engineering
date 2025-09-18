@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashutosh, father of Prompt Engineering</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.19.0",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/"
+  }
+}
+</script>
+<style>
+  @keyframes glitch-scan {
+    0%, 100% { transform: translateY(0) skewX(0); }
+    10% { transform: translateY(-2px) skewX(-2deg); }
+    20% { transform: translateY(2px) skewX(2deg); }
+    30% { transform: translateY(-2px) skewX(0); }
+    40% { transform: translateY(0) skewX(2deg); }
+    80% { transform: translateY(0) skewX(0); }
+    90% { transform: translateY(1px) skewX(-1deg); }
+  }
+  @keyframes glitch-line {
+    0% { top: -10%; opacity: 0; }
+    20% { opacity: 0.8; }
+    80% { opacity: 0.8; }
+    100% { top: 110%; opacity: 0; }
+  }
+  @keyframes blink {
+    50% { opacity: 0; }
+  }
+  .cursor-blink {
+    animation: blink 1s step-end infinite;
+  }
+</style>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
